@@ -1,0 +1,7 @@
+firebase_credentials.json
+__pycache__/
+*.pyc
+dist/
+build/
+*.exe
+datos.db
